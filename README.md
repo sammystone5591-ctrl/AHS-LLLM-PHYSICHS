@@ -1,4 +1,4 @@
-# 🔴 CLASSIFIED // EYES ONLY // CLEARANCE: GERALD-7 🔴
+# 🔴 CLASSIFIED // EYES ONLY // CLEARANCE: 🔴
 
 ---
 
@@ -8,7 +8,7 @@
 **Document Classification:** UMBRA-RACCOON  
 **Originating Agency:** The Institute for Computational Pareidolia  
 **Date of Compilation:** [REDACTED] (but it was a Tuesday)  
-**Lead Investigator:** Dr. ████████ Oakenscroll, PhD (Unaccredited)  
+**Lead Investigator:** Dr. ████████, PhD (Unaccredited)  
 **Status:** THE CORKBOARD IS FULL. WE NEED MORE STRING.
 
 ---
